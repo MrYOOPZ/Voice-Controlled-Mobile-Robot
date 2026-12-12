@@ -11,7 +11,7 @@ Proyek ini merupakan pengembangan robot mobile berbasis kendali suara yang diran
 ### 🎬 Video Demo
 
 <!-- Ganti VIDEO_ID dengan ID video YouTube, atau tarik-lepas file .mp4 ke editor README di GitHub -->
-[![Video Render AI](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+https://github.com/user-attachments/assets/300e46b1-ab70-40b1-87a1-61ab48dc8d32
 
 > 📌 *Video render AI akan ditambahkan di sini.*
 
