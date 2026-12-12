@@ -76,7 +76,7 @@ This project is the development of a voice-controlled mobile robot designed as a
 
 | Command | Action |
 |---|---|
-| *(fill in, e.g. "forward")* | Robot moves forward |
+| "forward" | Robot moves forward |
 | *(fill in, e.g. "backward")* | Robot moves backward |
 | *(fill in, e.g. "left")* | Robot turns left |
 | *(fill in, e.g. "right")* | Robot turns right |
