@@ -80,6 +80,9 @@ This project is the development of a voice-controlled mobile robot designed as a
 | "stop" | Robot stops |
 
 
+----------------------------------------------------------------------------------------------------------------------------
+
+
 ## 🇮🇩 Bahasa Indonesia
 
 Proyek ini merupakan pengembangan robot mobile berbasis kendali suara yang dirancang sebagai asisten dalam kegiatan panen di lingkungan greenhouse. Robot menggunakan teknologi pengenalan suara sebagai media perintah untuk mengendalikan pergerakan robot, sehingga dapat membantu proses mobilisasi selama kegiatan panen. Sistem ini dilengkapi dengan sensor ultrasonik untuk mendeteksi dan menghindari hambatan serta mikrokontroler ESP32 sebagai pusat pengendalian sistem. Pengembangan ini bertujuan menghadirkan solusi robotika yang dapat mendukung efisiensi dan kemudahan aktivitas pertanian berbasis teknologi otomatisasi.
