@@ -1,19 +1,16 @@
 # Voice-Controlled Mobile Robot for Harvesting Assistant in a Greenhouse Environment
 
-🌐 **Language:** [🇬🇧 English](#-english) | [🇮🇩 Bahasa Indonesia](#-bahasa-indonesia)
+🌐 **Language:** [English](#-english) | [Bahasa Indonesia](#-bahasa-indonesia)
 
 ---
 
-## 🇬🇧 English
+## English
 
 This project is the development of a voice-controlled mobile robot designed as an assistant for harvesting activities in a greenhouse environment. The robot uses speech recognition technology as the command interface to control its movement, helping with mobility during harvesting. The system is equipped with an ultrasonic sensor to detect and avoid obstacles, and an ESP32 microcontroller as the central controller. This development aims to deliver a robotics solution that supports the efficiency and ease of agricultural activities through automation technology.
 
 ### 🎬 Demo Video
 
-<!-- Replace VIDEO_ID with your YouTube ID, or drag and drop an .mp4 file here in the GitHub editor -->
 [![AI Render Video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
-
-> 📌 *The AI-rendered video will be added here.*
 
 ### ✨ Features
 
@@ -55,38 +52,33 @@ This project is the development of a voice-controlled mobile robot designed as a
 
 **3D View**
 
-![3D View](docs/images/robot-3d-view.png)
+<img width="813" height="545" alt="3D View" src="https://github.com/user-attachments/assets/8dd567aa-93ef-49b4-b99f-93a0c7c237be" />
+
 
 **Front View**
 
-![Front View](docs/images/robot-front-view.png)
+<img width="990" height="466" alt="Front View" src="https://github.com/user-attachments/assets/b490914f-7edb-4f96-b1e7-8a18bdd2ad9c" />
+
 
 **PCB**
 
-![PCB](docs/images/pcb-3d-view.png)
+<img width="578" height="368" alt="3D View PCB" src="https://github.com/user-attachments/assets/b394b95b-9c17-462c-9c4b-2e5297d55d34" />
+
 
 **Wiring Diagram**
 
-<!-- Add your wiring image as docs/images/wiring-diagram.png -->
-![Wiring Diagram](docs/images/wiring-diagram.png)
-
-> 📌 *The wiring diagram will be added here.*
+<img width="760" height="563" alt="Wiring" src="https://github.com/user-attachments/assets/6a8c7170-985b-488e-91f6-68f44ed0717b" />
 
 ### 🗣️ Voice Commands
 
 | Command | Action |
 |---|---|
 | "forward" | Robot moves forward |
-| *(fill in, e.g. "backward")* | Robot moves backward |
-| *(fill in, e.g. "left")* | Robot turns left |
-| *(fill in, e.g. "right")* | Robot turns right |
-| *(fill in, e.g. "stop")* | Robot stops |
+| "backward" | Robot moves backward |
+| "left" | Robot turns left |
+| "right" | Robot turns right |
+| "stop" | Robot stops |
 
-### 📄 License
-
-Choose a license for this project (e.g. MIT) and add a `LICENSE` file.
-
----
 
 ## 🇮🇩 Bahasa Indonesia
 
@@ -94,10 +86,7 @@ Proyek ini merupakan pengembangan robot mobile berbasis kendali suara yang diran
 
 ### 🎬 Video Demo
 
-<!-- Ganti VIDEO_ID dengan ID YouTube, atau tarik-lepas file .mp4 ke sini di editor GitHub -->
-[![Video Render AI](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
-
-> 📌 *Video render AI akan ditambahkan di sini.*
+https://github.com/user-attachments/assets/6102f22b-dbdc-4a3e-9741-276043b28978
 
 ### ✨ Fitur
 
@@ -139,33 +128,26 @@ Proyek ini merupakan pengembangan robot mobile berbasis kendali suara yang diran
 
 **Tampak 3D**
 
-![Tampak 3D](docs/images/robot-3d-view.png)
+<img width="813" height="545" alt="3D View" src="https://github.com/user-attachments/assets/8bdc1945-b0d2-419e-9b52-e5aa4b1c93d3" />
 
 **Tampak Depan**
 
-![Tampak Depan](docs/images/robot-front-view.png)
+<img width="990" height="466" alt="Front View" src="https://github.com/user-attachments/assets/d1d30645-5ff5-4f3b-9696-74ec048f2ac3" />
 
 **PCB**
 
-![PCB](docs/images/pcb-3d-view.png)
+<img width="578" height="368" alt="3D View PCB" src="https://github.com/user-attachments/assets/0ec20fc4-2e7c-4b43-9dc0-113966d0d02f" />
 
 **Diagram Wiring Kabel**
 
-<!-- Tambahkan gambar wiring sebagai docs/images/wiring-diagram.png -->
-![Diagram Wiring](docs/images/wiring-diagram.png)
-
-> 📌 *Gambar wiring kabel akan ditambahkan di sini.*
+<img width="760" height="563" alt="Wiring" src="https://github.com/user-attachments/assets/9df482c9-8279-4faa-aca0-0078546cf879" />
 
 ### 🗣️ Perintah Suara
 
 | Perintah | Aksi |
 |---|---|
-| *(isi, mis. "maju")* | Robot bergerak maju |
-| *(isi, mis. "mundur")* | Robot bergerak mundur |
-| *(isi, mis. "kiri")* | Robot berbelok ke kiri |
-| *(isi, mis. "kanan")* | Robot berbelok ke kanan |
-| *(isi, mis. "berhenti")* | Robot berhenti |
-
-### 📄 Lisensi
-
-Tentukan lisensi proyek ini (mis. MIT) dan tambahkan file `LICENSE`.
+| "maju" | Robot bergerak maju |
+| "mundur" | Robot bergerak mundur |
+| "kiri" | Robot berbelok ke kiri |
+| "kanan" | Robot berbelok ke kanan |
+| "berhenti" | Robot berhenti |
